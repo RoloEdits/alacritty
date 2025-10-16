@@ -41,7 +41,8 @@ tempfile = "3.12.0"
 toml.workspace = true
 toml_edit.workspace = true
 unicode-width = "0.2.0"
-winit = { version = "0.30.9", default-features = false, features = ["rwh_06", "serde"] }
+winit = { version = "0.30.12", default-features = false, features = ["rwh_06", "serde"] }
+mimalloc = { version = "0.1.48", features = ["v3"] }
 
 [build-dependencies]
 gl_generator = "0.14.0"
